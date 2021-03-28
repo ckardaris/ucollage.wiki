@@ -1,6 +1,4 @@
-## Usage
-
-### Supported Actions
+## Supported Actions
 `ucollage` supports a wide range of actions that you can perform on your images and can be
 extended to do almost anything. Each action represents a path you can take inside `ucollage`.
 For example some of these are are:
@@ -11,7 +9,7 @@ For example some of these are are:
 
 Checkout out the [default keybindings](https://github.com/ckardaris/ucollage/wiki/Usage#the-default-keybindings) to discover all the currently supported native actions.
 
-### Normal Mode
+## Normal Mode
 The `Normal` mode takes its name and inspiration from the `vim` normal mode. The user is able to
 use shortcuts in order to achieve the above actions.
 A `Normal` mode key sequence consists of an optional prefix (when that is supported for an action) followed by the keybinding
@@ -97,7 +95,7 @@ For the `xg` action:<br>
 - `%S` is replaced by all the files side by side
 - `%E` is replaced by all the edited files side by side
 
-### Command Mode
+## Command Mode
 Much like vim the user is able to perform the actions of the `Normal` mode in a `Command` mode
 which can be initiated by pressing `:`. A `Command` mode command has the following structure
 ```
@@ -134,7 +132,7 @@ rotateleft | `R`
 If the user presses `Enter` without providing a valid `prefix` then the program will ask for one,
 like it does in `Normal` mode.
 
-### Additional Information
+## Additional Information
 
 #### Autocomplete
 When the user is required to type some input then basic autocomplete is provided. By pressing
